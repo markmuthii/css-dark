@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Makes sizing more predictable */
+}
+
+body {
+  background-color: azure;
+}
+
+.container {
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+.header > .container {
+  background-color: brown;
+}
+
+.header {
+  background-color: blueviolet;
+}
